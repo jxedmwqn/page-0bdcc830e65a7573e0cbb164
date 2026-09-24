@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a9a923741c17a31d46a77102",
+  "owner": "jxedmwqn",
+  "repo": "page-0bdcc830e65a7573e0cbb164",
+  "title": "星云(Nebula)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0bdcc830e65a7573e0cbb164",
+      "a": "星云(Nebula)",
+      "b": "稳定全球clash加速器",
+      "entity": "星云(Nebula)",
+      "brand": "星云(Nebula)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a6f65ac00e6b28edc884a201a2256596ea32903ee578d9a5882862509546e049",
+      "content": {
+        "primary_entity": "星云(Nebula)",
+        "keyword1": "星云(Nebula)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备选择对应的 Clash 客户端，按系统下载后导入订阅即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选择适合的客户端",
+          "AI_CLOSING_TEXT": "根据日常设备数量与流量需求选择星云(Nebula)套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连接更从容",
+          "AI_DESCRIPTION": "，星云(Nebula)为全球访问场景提供 Clash 订阅配置，覆盖基础版、旗舰版与团队版三档选择。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并配有 IPLC 专线优化游戏加速；团队版每月 1000GB 流量、支持 20 台设备，可定制企业路由。按年付可节省更多，适合长期使用的个人与团队。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与线路类型三个角度选择星云(Nebula)套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备，按用量匹配。",
+          "AI_FEATURE_TEXT_2": "手机、电脑与路由器设备数量不同，选套餐时先统计常连设备，再留出余量，避免中途升级麻烦。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省；旗舰版与团队版提供 IPLC 专线、流媒体解锁和优先支持等差异权益。",
+          "AI_FEATURE_TITLE_1": "流量与设备档位",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TITLE_3": "周期与权益差异",
+          "AI_GUIDE_INTRO": "三步完成星云(Nebula)套餐选择与客户端订阅配置。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "星云(Nebula)提供 Clash 订阅配置，面向需要全球访问的个人与团队。根据设备数量与流量需求，可选择基础版、旗舰版或团队版，按年付更省费用。",
+          "AI_HERO_SUBTITLE": "多设备套餐，灵活订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付价格更省，长期使用划算",
+          "AI_PLANS_INTRO": "基础版适合轻量用户，旗舰版适合多设备与游戏需求，团队版满足高流量与定制路由。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "先确定常用设备数量与每月大致流量，再对照基础版、旗舰版、团队版的额度进行选择。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量上限与线路权益，确认符合自己的使用场景。",
+          "AI_STEP_TEXT_3": "按照 Clash 客户端文档导入订阅链接，完成设备配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "星云(Nebula) Clash 订阅",
+          "AI_FAQ_ANSWER_1": "基础版适合 1 至 3 台设备、月流量 100GB 以内的情况；如果常用流媒体或游戏，旗舰版每月 300GB 和 5 台设备更合适。",
+          "AI_FAQ_ANSWER_2": "一台设备可同时连接多个客户端，但并发在线设备数受套餐限制，基础版 3 台，旗舰版 5 台，团队版 20 台。",
+          "AI_FAQ_ANSWER_3": "订阅地址从购买后提供的面板复制，粘贴进客户端即可拉取节点。换设备时重新导入同一订阅就行。",
+          "AI_FAQ_ANSWER_4": "支持按月或按年计费，年付比月付更划算，例如基础版月付 ¥15，年付 ¥150，相当于省下两个月费用。",
+          "AI_FAQ_ANSWER_5": "基础版提供普通线路节点池；旗舰版和团队版分别有 IPLC 专线与 VIP 专属高带宽节点，适合对延迟和带宽要求更高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "星云套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "同一账号可以同时连几台设备？",
+          "AI_FAQ_QUESTION_3": "订阅地址在哪里获取？",
+          "AI_FAQ_QUESTION_4": "支持哪些付费周期？",
+          "AI_FAQ_QUESTION_5": "不同套餐的节点线路有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--ghq334afkaq68dz1m39e716a.com",
+    "host": "xn--ghq334afkaq68dz1m39e716a.com"
+  },
+  "file_hashes": {
+    "index.html": "f9838c985f6b337f7276e360ff664210e57815df0b1c8935f0917fb75452caac",
+    "sitemap.xml": "6d151dab9cb30bad081bca8fb7b39e7df91e3dc5384091c71f576f61ebd9d12a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0e81cc1463deba6c1b6552499266393d95b0b5a8e9a25a23945d4b1a6403a47a",
+    "robots.txt": "59998e9ab6d02fb7ab2c7a05f8e1dd94273b6215938b848642ad23d55a0f73db",
+    "efde9e7c830c6220c014384f7579c589.txt": "b19550b49d11e9222efe9ea60860083ba798ad149396189443d52ed79188dc8a"
+  },
+  "revision": "cb0632b247d5a8a4c901c2c11e878c492902f9c975a43c9f4df5b7f5dfc45362"
+}
